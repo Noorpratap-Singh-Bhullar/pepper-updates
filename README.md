@@ -1,15 +1,22 @@
 # Pepper
 
-The newest version is **1.2.0**.
+The newest version is **1.3.0**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
-| Android TV, Google TV | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
-| iPhone, iPad | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
-| Apple TV | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
-| Mac | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
-| Windows | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
+| Android phone, tablet, foldable | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Android TV, Google TV | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| iPhone, iPad | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Apple TV | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Mac | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Windows | 1.2.0 (4) | 2026-12-27 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
+
+## What is new in 1.3.0
+
+- A guided start: Pepper shows how to add your first add-on, and tries it out
+- Send your add-ons to another device with a code, or keep them the same on all your devices
+- When no video is found, Pepper says why, and what helps
+- "Install" on an add-on's page opens Pepper
 
 ## What is new in 1.2.0
 
