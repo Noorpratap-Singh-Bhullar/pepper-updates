@@ -1,15 +1,23 @@
 # Pepper
 
-The newest version is **1.3.1**.
+The newest version is **1.4.0**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| Android TV, Google TV | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| iPhone, iPad | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| Apple TV | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| Mac | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| Windows | 1.3.1 (6) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.1) |
+| Android phone, tablet, foldable | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Android TV, Google TV | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| iPhone, iPad | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Apple TV | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Mac | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Windows | 1.3.1 (6) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.1) |
+
+## What is new in 1.4.0
+
+- One-tap Play: Pepper picks the best stream for your screen and internet speed, and starts it
+- When a source fails or is too slow, the next one takes over at the same moment of the film
+- Hold Play to choose a stream yourself; on a computer, right-click it
+- Resume goes on at once, and uses less mobile data when you are not on Wi-Fi
+- Slower add-ons get more time to answer
 
 ## What is new in 1.3.1
 
