@@ -1,0 +1,43 @@
+{
+  "newest": {
+    "android": {
+      "version": "1.1.0",
+      "build": 2,
+      "date": "2026-12-27",
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.1.0"
+    },
+    "androidTv": {
+      "version": "1.0.0",
+      "build": 1,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates"
+    },
+    "ios": {
+      "version": "1.0.0",
+      "build": 1,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates"
+    },
+    "appleTv": {
+      "version": "1.0.0",
+      "build": 1,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates"
+    },
+    "macos": {
+      "version": "1.1.0",
+      "build": 2,
+      "date": "2026-12-27",
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.1.0"
+    },
+    "windows": {
+      "version": "1.0.0",
+      "build": 1,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates"
+    }
+  },
+  "news": {
+    "1.1.0": [
+      "Your own lists, shared with the family",
+      "Your phone as the remote of the TV",
+      "New widgets, now on iPhone, iPad and Mac too"
+    ]
+  }
+}
