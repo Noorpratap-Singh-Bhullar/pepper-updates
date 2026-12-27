@@ -1,15 +1,28 @@
 # Pepper
 
-The newest version is **1.1.0**.
+The newest version is **1.2.0**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.1.0 (2) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.1.0) |
-| Android TV, Google TV | 1.0.0 (1) |  | Older | Not here yet |
-| iPhone, iPad | 1.0.0 (1) |  | Older | Not here yet |
-| Apple TV | 1.0.0 (1) |  | Older | Not here yet |
-| Mac | 1.1.0 (2) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.1.0) |
+| Android phone, tablet, foldable | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
+| Android TV, Google TV | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
+| iPhone, iPad | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
+| Apple TV | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
+| Mac | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
 | Windows | 1.0.0 (1) |  | Older | Not here yet |
+
+## What is new in 1.2.0
+
+- Watch together: two homes, the same film, at the same moment
+- React, write and take a break together
+- Plan a film for a day, with a reminder
+- A calmer title page: Watched is now in the Library list
+
+## What is new in 1.1.1
+
+- Subtitles keep coming when a source has reached its daily limit
+- Subtitle lists show which release each one fits
+- Polish, Swedish, Czech and Brazilian Portuguese subtitles are told apart
 
 ## What is new in 1.1.0
 
@@ -21,6 +34,7 @@ The newest version is **1.1.0**.
 
 - **Android:** open the APK file on the phone, and allow the installation when Android asks.
 - **Mac:** open the DMG file and drag Pepper to Applications. The first time, macOS says that it can't check Pepper: open System Settings, Privacy & Security, and choose "Open Anyway".
+- **iPhone, iPad (iOS 16 or newer) and Apple TV (tvOS 17 or newer):** these files are not signed by Apple, so they don't open with a tap. A computer puts them on the device, with a program such as [Sideloadly](https://sideloadly.io) and your own Apple Account. With a free account Pepper stops opening after 7 days; put it on again the same way, without deleting it first, and what you saved stays.
 - A newer version goes over the old one. What you saved stays; on a Mac you sign in again.
 
 Pepper has no videos of its own: they come from the add-ons you add.
