@@ -1,15 +1,20 @@
 # Pepper
 
-The newest version is **1.4.0**.
+The newest version is **1.4.1**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
-| Android TV, Google TV | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
-| iPhone, iPad | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
-| Apple TV | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
-| Mac | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
-| Windows | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Android phone, tablet, foldable | 1.4.1 (8) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.1) |
+| Android TV, Google TV | 1.4.1 (8) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.1) |
+| iPhone, iPad | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Apple TV | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Mac | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Windows | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+
+## What is new in 1.4.1
+
+- On Android phones, tablets and TVs, you stay signed in after closing Pepper, also on a device where it was installed anew
+- Android's own backup now keeps your Pepper settings even when you have downloaded videos
 
 ## What is new in 1.4.0
 
