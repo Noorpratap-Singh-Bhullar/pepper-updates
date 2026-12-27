@@ -1,31 +1,34 @@
 {
   "newest": {
     "android": {
-      "version": "1.1.0",
-      "build": 2,
+      "version": "1.2.0",
+      "build": 4,
       "date": "2026-12-27",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.1.0"
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0"
     },
     "androidTv": {
-      "version": "1.0.0",
-      "build": 1,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates"
+      "version": "1.2.0",
+      "build": 4,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0",
+      "date": "2026-12-27"
     },
     "ios": {
-      "version": "1.0.0",
-      "build": 1,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates"
+      "version": "1.2.0",
+      "build": 4,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0",
+      "date": "2026-12-27"
     },
     "appleTv": {
-      "version": "1.0.0",
-      "build": 1,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates"
+      "version": "1.2.0",
+      "build": 4,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0",
+      "date": "2026-12-27"
     },
     "macos": {
-      "version": "1.1.0",
-      "build": 2,
+      "version": "1.2.0",
+      "build": 4,
       "date": "2026-12-27",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.1.0"
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0"
     },
     "windows": {
       "version": "1.0.0",
@@ -34,6 +37,17 @@
     }
   },
   "news": {
+    "1.2.0": [
+      "Watch together: two homes, the same film, at the same moment",
+      "React, write and take a break together",
+      "Plan a film for a day, with a reminder",
+      "A calmer title page: Watched is now in the Library list"
+    ],
+    "1.1.1": [
+      "Subtitles keep coming when a source has reached its daily limit",
+      "Subtitle lists show which release each one fits",
+      "Polish, Swedish, Czech and Brazilian Portuguese subtitles are told apart"
+    ],
     "1.1.0": [
       "Your own lists, shared with the family",
       "Your phone as the remote of the TV",
