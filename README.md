@@ -9,7 +9,7 @@ The newest version is **1.4.0**.
 | iPhone, iPad | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
 | Apple TV | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
 | Mac | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
-| Windows | 1.3.1 (6) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.1) |
+| Windows | 1.4.0 (7) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
 
 ## What is new in 1.4.0
 
