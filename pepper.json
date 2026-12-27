@@ -1,15 +1,15 @@
 {
   "newest": {
     "android": {
-      "version": "1.4.0",
-      "build": 7,
+      "version": "1.4.1",
+      "build": 8,
       "date": "2026-12-28",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0"
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.1"
     },
     "androidTv": {
-      "version": "1.4.0",
-      "build": 7,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0",
+      "version": "1.4.1",
+      "build": 8,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.1",
       "date": "2026-12-28"
     },
     "ios": {
@@ -38,6 +38,10 @@
     }
   },
   "news": {
+    "1.4.1": [
+      "On Android phones, tablets and TVs, you stay signed in after closing Pepper, also on a device where it was installed anew",
+      "Android's own backup now keeps your Pepper settings even when you have downloaded videos"
+    ],
     "1.4.0": [
       "One-tap Play: Pepper picks the best stream for your screen and internet speed, and starts it",
       "When a source fails or is too slow, the next one takes over at the same moment of the film",
