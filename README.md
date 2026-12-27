@@ -9,7 +9,7 @@ The newest version is **1.2.0**.
 | iPhone, iPad | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
 | Apple TV | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
 | Mac | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
-| Windows | 1.0.0 (1) |  | Older | Not here yet |
+| Windows | 1.2.0 (4) | 2026-12-27 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.2.0) |
 
 ## What is new in 1.2.0
 
@@ -34,6 +34,7 @@ The newest version is **1.2.0**.
 
 - **Android:** open the APK file on the phone, and allow the installation when Android asks.
 - **Mac:** open the DMG file and drag Pepper to Applications. The first time, macOS says that it can't check Pepper: open System Settings, Privacy & Security, and choose "Open Anyway".
+- **Windows 10 or 11 (64-bit):** unzip the whole file into a folder, then open flicko_flow.exe in it. Pepper is not signed, so Windows may show a warning the first time: choose "More info", then "Run anyway".
 - **iPhone, iPad (iOS 16 or newer) and Apple TV (tvOS 17 or newer):** these files are not signed by Apple, so they don't open with a tap. A computer puts them on the device, with a program such as [Sideloadly](https://sideloadly.io) and your own Apple Account. With a free account Pepper stops opening after 7 days; put it on again the same way, without deleting it first, and what you saved stays.
 - A newer version goes over the old one. What you saved stays; on a Mac you sign in again.
 
