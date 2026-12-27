@@ -1,15 +1,19 @@
 # Pepper
 
-The newest version is **1.3.0**.
+The newest version is **1.3.1**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| Android TV, Google TV | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| iPhone, iPad | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| Apple TV | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| Mac | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
-| Windows | 1.3.0 (5) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Android phone, tablet, foldable | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Android TV, Google TV | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| iPhone, iPad | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Apple TV | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Mac | 1.3.0 (5) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0) |
+| Windows | 1.3.1 (6) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.1) |
+
+## What is new in 1.3.1
+
+- On Windows, films and series play smoothly: the picture no longer freezes for a moment every few seconds
 
 ## What is new in 1.3.0
 
