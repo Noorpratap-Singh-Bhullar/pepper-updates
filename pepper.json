@@ -1,34 +1,34 @@
 {
   "newest": {
     "android": {
-      "version": "1.3.0",
-      "build": 5,
+      "version": "1.4.0",
+      "build": 7,
       "date": "2026-12-28",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0"
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0"
     },
     "androidTv": {
-      "version": "1.3.0",
-      "build": 5,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0",
+      "version": "1.4.0",
+      "build": 7,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0",
       "date": "2026-12-28"
     },
     "ios": {
-      "version": "1.3.0",
-      "build": 5,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0",
+      "version": "1.4.0",
+      "build": 7,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0",
       "date": "2026-12-28"
     },
     "appleTv": {
-      "version": "1.3.0",
-      "build": 5,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0",
+      "version": "1.4.0",
+      "build": 7,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0",
       "date": "2026-12-28"
     },
     "macos": {
-      "version": "1.3.0",
-      "build": 5,
+      "version": "1.4.0",
+      "build": 7,
       "date": "2026-12-28",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.3.0"
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0"
     },
     "windows": {
       "version": "1.3.1",
@@ -38,6 +38,13 @@
     }
   },
   "news": {
+    "1.4.0": [
+      "One-tap Play: Pepper picks the best stream for your screen and internet speed, and starts it",
+      "When a source fails or is too slow, the next one takes over at the same moment of the film",
+      "Hold Play to choose a stream yourself; on a computer, right-click it",
+      "Resume goes on at once, and uses less mobile data when you are not on Wi-Fi",
+      "Slower add-ons get more time to answer"
+    ],
     "1.3.1": [
       "On Windows, films and series play smoothly: the picture no longer freezes for a moment every few seconds"
     ],
