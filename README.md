@@ -1,15 +1,23 @@
 # Pepper
 
-The newest version is **1.5.0**.
+The newest version is **1.6.0**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
-| Android TV, Google TV | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
-| iPhone, iPad | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
-| Apple TV | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
-| Mac | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
+| Android phone, tablet, foldable | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
+| Android TV, Google TV | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
+| iPhone, iPad | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
+| Apple TV | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
+| Mac | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
 | Windows | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+
+## What is new in 1.6.0
+
+- Franchises: Star Wars, Marvel, Harry Potter and 36 more as one path, with what you've seen, what comes next and how long is left
+- Watch in the order the films came out or in the order of the story, with the series or without them
+- When a film ends, Pepper offers the next one on its path. Nothing starts by itself
+- Next Up on Home follows the path you are on, and a film's page shows its place in it
+- Children have their own row, Film series, from the first film to the last
 
 ## What is new in 1.5.0
 
