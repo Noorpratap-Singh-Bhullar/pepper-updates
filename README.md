@@ -1,15 +1,22 @@
 # Pepper
 
-The newest version is **1.4.1**.
+The newest version is **1.5.0**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.4.1 (8) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.1) |
-| Android TV, Google TV | 1.4.1 (8) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.1) |
-| iPhone, iPad | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
-| Apple TV | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
-| Mac | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Android phone, tablet, foldable | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
+| Android TV, Google TV | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
+| iPhone, iPad | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
+| Apple TV | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
+| Mac | 1.5.0 (9) | 2026-12-28 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0) |
 | Windows | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+
+## What is new in 1.5.0
+
+- Time limits for children: minutes for school days and weekends, and a bedtime, counted on all your devices together
+- When the time is up, a child can ask for more. You answer with your PIN, in Pepper on another device, or right in a message on your Android phone
+- A child's Home shows how much time is left, and what still fits into it
+- Who's that? Pause a film or an episode to see who is in it, and where you know them from
 
 ## What is new in 1.4.1
 
