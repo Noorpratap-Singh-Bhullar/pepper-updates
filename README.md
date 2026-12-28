@@ -9,7 +9,7 @@ The newest version is **1.6.0**.
 | iPhone, iPad | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
 | Apple TV | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
 | Mac | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
-| Windows | 1.4.0 (7) | 2026-12-28 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.4.0) |
+| Windows | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
 
 ## What is new in 1.6.0
 
