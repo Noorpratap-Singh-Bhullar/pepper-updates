@@ -1,34 +1,34 @@
 {
   "newest": {
     "android": {
-      "version": "1.5.0",
-      "build": 9,
-      "date": "2026-12-28",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0"
+      "version": "1.6.0",
+      "build": 10,
+      "date": "2026-12-29",
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0"
     },
     "androidTv": {
-      "version": "1.5.0",
-      "build": 9,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0",
-      "date": "2026-12-28"
+      "version": "1.6.0",
+      "build": 10,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0",
+      "date": "2026-12-29"
     },
     "ios": {
-      "version": "1.5.0",
-      "build": 9,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0",
-      "date": "2026-12-28"
+      "version": "1.6.0",
+      "build": 10,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0",
+      "date": "2026-12-29"
     },
     "appleTv": {
-      "version": "1.5.0",
-      "build": 9,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0",
-      "date": "2026-12-28"
+      "version": "1.6.0",
+      "build": 10,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0",
+      "date": "2026-12-29"
     },
     "macos": {
-      "version": "1.5.0",
-      "build": 9,
-      "date": "2026-12-28",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.5.0"
+      "version": "1.6.0",
+      "build": 10,
+      "date": "2026-12-29",
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0"
     },
     "windows": {
       "version": "1.4.0",
@@ -38,6 +38,13 @@
     }
   },
   "news": {
+    "1.6.0": [
+      "Franchises: Star Wars, Marvel, Harry Potter and 36 more as one path, with what you've seen, what comes next and how long is left",
+      "Watch in the order the films came out or in the order of the story, with the series or without them",
+      "When a film ends, Pepper offers the next one on its path. Nothing starts by itself",
+      "Next Up on Home follows the path you are on, and a film's page shows its place in it",
+      "Children have their own row, Film series, from the first film to the last"
+    ],
     "1.5.0": [
       "Time limits for children: minutes for school days and weekends, and a bedtime, counted on all your devices together",
       "When the time is up, a child can ask for more. You answer with your PIN, in Pepper on another device, or right in a message on your Android phone",
