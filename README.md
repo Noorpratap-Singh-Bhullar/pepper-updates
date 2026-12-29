@@ -1,15 +1,25 @@
 # Pepper
 
-The newest version is **1.6.0**.
+The newest version is **1.7.0**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
-| Android TV, Google TV | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
-| iPhone, iPad | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
-| Apple TV | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
-| Mac | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
-| Windows | 1.6.0 (10) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
+| Android phone, tablet, foldable | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
+| Android TV, Google TV | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
+| iPhone, iPad | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
+| Apple TV | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
+| Mac | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
+| Windows | 1.6.0 (10) | 2026-12-29 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
+
+## What is new in 1.7.0
+
+- Videos start at once: Pepper gets the video ready while you are on a title's page. Settings, Playback lets you choose Off, Wi-Fi only, or Wi-Fi and mobile data
+- Subtitles that fit: downloaded subtitles line themselves up with the film. Two languages at once, and Find a line takes you back to something that was said
+- After a film or a series, one calm last page: say how it was, see what to watch next, and hear about it if a scene follows the credits
+- The card for the next episode comes when the credits begin, not while the story still goes on
+- Balanced or Sharpest on phones and small tablets: choose the quicker start, or 4K where your device and your line can carry it
+- Home opens at once, and new welcome pages show what Pepper can do
+- On Android, a stream that no longer works doesn't close Pepper any more; it finds another one
 
 ## What is new in 1.6.0
 
