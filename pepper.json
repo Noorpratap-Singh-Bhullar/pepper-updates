@@ -1,34 +1,34 @@
 {
   "newest": {
     "android": {
-      "version": "1.6.0",
-      "build": 10,
+      "version": "1.7.0",
+      "build": 11,
       "date": "2026-12-29",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0"
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0"
     },
     "androidTv": {
-      "version": "1.6.0",
-      "build": 10,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0",
+      "version": "1.7.0",
+      "build": 11,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0",
       "date": "2026-12-29"
     },
     "ios": {
-      "version": "1.6.0",
-      "build": 10,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0",
+      "version": "1.7.0",
+      "build": 11,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0",
       "date": "2026-12-29"
     },
     "appleTv": {
-      "version": "1.6.0",
-      "build": 10,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0",
+      "version": "1.7.0",
+      "build": 11,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0",
       "date": "2026-12-29"
     },
     "macos": {
-      "version": "1.6.0",
-      "build": 10,
+      "version": "1.7.0",
+      "build": 11,
       "date": "2026-12-29",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0"
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0"
     },
     "windows": {
       "version": "1.6.0",
@@ -38,6 +38,15 @@
     }
   },
   "news": {
+    "1.7.0": [
+      "Videos start at once: Pepper gets the video ready while you are on a title's page. Settings, Playback lets you choose Off, Wi-Fi only, or Wi-Fi and mobile data",
+      "Subtitles that fit: downloaded subtitles line themselves up with the film. Two languages at once, and Find a line takes you back to something that was said",
+      "After a film or a series, one calm last page: say how it was, see what to watch next, and hear about it if a scene follows the credits",
+      "The card for the next episode comes when the credits begin, not while the story still goes on",
+      "Balanced or Sharpest on phones and small tablets: choose the quicker start, or 4K where your device and your line can carry it",
+      "Home opens at once, and new welcome pages show what Pepper can do",
+      "On Android, a stream that no longer works doesn't close Pepper any more; it finds another one"
+    ],
     "1.6.0": [
       "Franchises: Star Wars, Marvel, Harry Potter and 36 more as one path, with what you've seen, what comes next and how long is left",
       "Watch in the order the films came out or in the order of the story, with the series or without them",
