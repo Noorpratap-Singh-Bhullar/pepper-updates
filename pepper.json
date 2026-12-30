@@ -31,10 +31,10 @@
       "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0"
     },
     "windows": {
-      "version": "1.6.0",
-      "build": 10,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0",
-      "date": "2026-12-29"
+      "version": "1.8.0",
+      "build": 12,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0",
+      "date": "2026-12-31"
     }
   },
   "news": {
