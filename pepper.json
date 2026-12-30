@@ -1,34 +1,34 @@
 {
   "newest": {
     "android": {
-      "version": "1.7.0",
-      "build": 11,
-      "date": "2026-12-29",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0"
+      "version": "1.8.0",
+      "build": 12,
+      "date": "2026-12-31",
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0"
     },
     "androidTv": {
-      "version": "1.7.0",
-      "build": 11,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0",
-      "date": "2026-12-29"
+      "version": "1.8.0",
+      "build": 12,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0",
+      "date": "2026-12-31"
     },
     "ios": {
-      "version": "1.7.0",
-      "build": 11,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0",
-      "date": "2026-12-29"
+      "version": "1.8.0",
+      "build": 12,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0",
+      "date": "2026-12-31"
     },
     "appleTv": {
-      "version": "1.7.0",
-      "build": 11,
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0",
-      "date": "2026-12-29"
+      "version": "1.8.0",
+      "build": 12,
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0",
+      "date": "2026-12-31"
     },
     "macos": {
-      "version": "1.7.0",
-      "build": 11,
-      "date": "2026-12-29",
-      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0"
+      "version": "1.8.0",
+      "build": 12,
+      "date": "2026-12-31",
+      "link": "https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0"
     },
     "windows": {
       "version": "1.6.0",
@@ -38,6 +38,15 @@
     }
   },
   "news": {
+    "1.8.0": [
+      "Real pictures above the timeline: drag along it and see the scene you are about to land on",
+      "Without internet, the film plays what it has already loaded, keeps your place, and goes on by itself when the connection is back",
+      "The next episode starts at once, because Pepper gets it ready while the current one ends",
+      "The video pauses when your headphones come out or a call comes in, and headphone buttons and media keys control it",
+      "Always with sound: when a file's sound can't be played on your device, Pepper looks for a version that can be heard",
+      "A series remembers the language and the speed you chose",
+      "Undo after removing something from Continue Watching, and search finds titles that are misspelled"
+    ],
     "1.7.0": [
       "Videos start at once: Pepper gets the video ready while you are on a title's page. Settings, Playback lets you choose Off, Wi-Fi only, or Wi-Fi and mobile data",
       "Subtitles that fit: downloaded subtitles line themselves up with the film. Two languages at once, and Find a line takes you back to something that was said",
