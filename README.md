@@ -1,15 +1,25 @@
 # Pepper
 
-The newest version is **1.7.0**.
+The newest version is **1.8.0**.
 
 | For | Version | Since | | Download |
 | --- | --- | --- | --- | --- |
-| Android phone, tablet, foldable | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
-| Android TV, Google TV | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
-| iPhone, iPad | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
-| Apple TV | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
-| Mac | 1.7.0 (11) | 2026-12-29 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.7.0) |
+| Android phone, tablet, foldable | 1.8.0 (12) | 2026-12-31 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0) |
+| Android TV, Google TV | 1.8.0 (12) | 2026-12-31 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0) |
+| iPhone, iPad | 1.8.0 (12) | 2026-12-31 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0) |
+| Apple TV | 1.8.0 (12) | 2026-12-31 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0) |
+| Mac | 1.8.0 (12) | 2026-12-31 | Newest | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.8.0) |
 | Windows | 1.6.0 (10) | 2026-12-29 | Older | [Get it](https://github.com/Noorpratap-Singh-Bhullar/pepper-updates/releases/tag/v1.6.0) |
+
+## What is new in 1.8.0
+
+- Real pictures above the timeline: drag along it and see the scene you are about to land on
+- Without internet, the film plays what it has already loaded, keeps your place, and goes on by itself when the connection is back
+- The next episode starts at once, because Pepper gets it ready while the current one ends
+- The video pauses when your headphones come out or a call comes in, and headphone buttons and media keys control it
+- Always with sound: when a file's sound can't be played on your device, Pepper looks for a version that can be heard
+- A series remembers the language and the speed you chose
+- Undo after removing something from Continue Watching, and search finds titles that are misspelled
 
 ## What is new in 1.7.0
 
